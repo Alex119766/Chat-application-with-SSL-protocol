@@ -1,0 +1,16 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Conversation history
+data/*.jsonl
+
+# Private keys
+*.key
+
+# Local environment settings
+.env
