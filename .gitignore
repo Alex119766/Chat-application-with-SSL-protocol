@@ -14,3 +14,6 @@ data/*.jsonl
 
 # Local environment settings
 .env
+
+# macOS
+.DS_Store
